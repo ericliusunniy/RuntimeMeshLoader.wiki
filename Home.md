@@ -8,5 +8,4 @@
 
 # Package:
 After package your project, you need to copy assimp-vc140-mt.dll(in RuntimeMeshLoader\Binaries\Win64) to [YourProjectName]\Binaries\Win64.  
-You also need to copy your mesh files to [YourProjectName]\Content
 
