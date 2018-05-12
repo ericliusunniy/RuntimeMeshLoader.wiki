@@ -1,6 +1,3 @@
-# Unreal Engine 4.16
-You need to download Runtime Mesh Component plugin in Unreal Marketplace.
-
 # Usage:
 1.Click "View Options" in Content Browser, check on "Show Plugin Content"  
 2.Find "MeshLoader" Actor class in RuntimeMeshLoader Content  
